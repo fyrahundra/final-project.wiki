@@ -1,4 +1,4 @@
-### DATE
+### 2026-0417
 #### Commit: [text](url)
-#### WHAT IS NEW
+#### Changed from TipTap to monaco for code
 ***
