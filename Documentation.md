@@ -7,4 +7,8 @@
 #### Last documentation - commit [0721128eb9b98ae59f16bd8e63846b5576ea5e04](https://github.com/fyrahundra/final-project/commit/0721128eb9b98ae59f16bd8e63846b5576ea5e04)
 
 #### Summary of big changes since last commit:
-- jnkj
+- Docker: The code runner that was using a sandboxed docker container that was deleted when it finished has been changed to a "normal" container with strict limitations. If I could have had it my way I would have kept the previus implementation, however due to how hosting dockerfiles on render works this is not possible.
+
+- Admin view:
+- Render:
+- Instructor promotion:
